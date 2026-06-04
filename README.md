@@ -1,6 +1,6 @@
 # Forkyard
 
-Forkyard is an open source project marketplace scaffold built with Next.js 14 App Router, Supabase Auth/Postgres, Tailwind CSS, and Octokit.
+Forkyard is an open source marketplace for contributors and project maintainers, built with Next.js 14 App Router, Supabase Auth/Postgres, Tailwind CSS, and Octokit.
 
 ## Getting Started
 
