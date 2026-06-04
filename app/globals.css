@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  min-height: 100%;
+  background: #0e1116;
+}
+
+body {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at top left, rgba(114, 246, 180, 0.13), transparent 30rem),
+    linear-gradient(135deg, #0e1116 0%, #121722 52%, #0f1519 100%);
+  color: #f7fbff;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(114, 246, 180, 0.3);
+}
